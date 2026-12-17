@@ -2,9 +2,6 @@
 Documentation of my first ever homelab from September 2nd 2026 and onwards 
 
 Current hardware
-## Raspberry Pi 3 (2015) x2 
-Storage - none yet planning on buying a 32 gb sd card pack
-purpose - They will run Pi-hole in a cluster for redundancy
 
  ## Main tower HP Compaq Elite 8300 series
 specs i7-3770 16gb of ram
